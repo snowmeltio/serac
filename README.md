@@ -2,6 +2,8 @@
 
 **Manage your Claude Code agents, workflows, and teams.**
 
+> **Serac is no longer in active maintenance (December 2026).** Claude Code and the Claude desktop app now cover most of what Serac was built for: running sessions side by side, seeing which one needs you, and tracking usage. v1.34.0 is the last planned release. Serac still works and stays available, but it reads undocumented Claude Code files, so a future Claude Code update may break it. The source stays here under the same licence.
+
 Serac is a VS Code sidebar that turns your Claude Code sessions into colour-coded status cards, so across many windows you can see at a glance which agent needs you, which is done, and which is blocked, then drill into any of them. It also surfaces Claude Code **Workflow** runs and **Agent Teams** as cards you can manage and explore.
 
 In one sidebar, you get:
