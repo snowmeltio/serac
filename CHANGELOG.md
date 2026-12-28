@@ -1,5 +1,13 @@
 # Changelog
 
+## v1.34.0 (unreleased) - Last planned release
+
+### Changed
+- **Serac is no longer in active maintenance.** Claude Code and the Claude desktop app now cover most of what Serac was built for. This is the last planned release. Serac keeps working for as long as the Claude Code files it reads keep their current form.
+
+### Maintenance
+- Updated development dependencies, which clears most known security warnings. The rest are in build and test tools only; Serac ships with no third-party runtime dependencies.
+
 ## v1.33.1 (2026-10-31) - Background commands keep the card running
 
 ### Fixed
